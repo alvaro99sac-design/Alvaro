@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contactos | D' MAR S.R.L.</title>
+    <link rel="stylesheet" href="css/estilo.css">
+</head>
+<body>
+    <header>
+        <div class="logo">D' MAR S.R.L.</div>
+        <button class="menu-toggle" id="menu-toggle" aria-label="Abrir menú">&#9776;</button>
+        <nav id="nav-menu">
+            <ul>
+                <li><a href="index.html" class="activo">Inicio</a></li>
+                <li><a href="productos.html">Productos</a></li>
+                <li><a href="nosotros.html">Nosotros</a></li>
+                <li><a href="contacto.html">Contactos</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="contenedor">
+        <h1>Contáctanos</h1>
+        <div class="contacto-grid">
+            <div class="info-contacto">
+                <h2>Información Directa</h2>
+                <p><strong>Razón Social:</strong> D' MAR S.R.L.</p>
+                <p><strong>Dirección:</strong> Av. Costanera #450, Zona Sur</p>
+                <p><strong>Teléfono / WhatsApp:</strong> +591 700-12345</p>
+                <p><strong>Correo:</strong> ventas@dmarsrl.com</p>
+                <p><strong>Horario:</strong> Lunes a Sábado de 08:00 a 18:00</p>
+            </div>
+
+            <form id="form-contacto" class="formulario">
+                <h2>Envíanos tu consulta o pedido</h2>
+                <label for="nombre">Nombre o Empresa:</label>
+                <input type="text" id="nombre" required placeholder="Ej. Restaurante El Puerto">
+
+                <label for="telefono">Teléfono:</label>
+                <input type="tel" id="telefono" required placeholder="Ej. 71234567">
+
+                <label for="correo">Correo Electrónico:</label>
+                <input type="email" id="correo" required placeholder="correo@ejemplo.com">
+
+                <label for="mensaje">Mensaje / Detalle de pedido:</label>
+                <textarea id="mensaje" rows="4" required placeholder="Escribe aquí los productos que necesitas..."></textarea>
+
+                <button type="submit" class="btn">Enviar Mensaje</button>
+                <p id="respuesta-form" class="mensaje-exito"></p>
+            </form>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 D' MAR S.R.L. Todos los derechos reservados.</p>
+    </footer>
+    <script src="js/java.js"></script>
+</body>
+</html>

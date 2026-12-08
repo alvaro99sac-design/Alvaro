@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Productos | D' MAR S.R.L.</title>
+    <link rel="stylesheet" href="css/estilo.css">
+</head>
+<body>
+    <header>
+        <div class="logo">D' MAR S.R.L.</div>
+        <button class="menu-toggle" id="menu-toggle" aria-label="Abrir menú">&#9776;</button>
+        <nav id="nav-menu">
+            <ul>
+                <li><a href="index.html" class="activo">Inicio</a></li>
+                <li><a href="productos.html">Productos</a></li>
+                <li><a href="nosotros.html">Nosotros</a></li>
+                <li><a href="contacto.html">Contactos</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="contenedor">
+        <h1>Nuestros Productos</h1>
+        
+        <div class="barra-herramientas">
+            <div class="filtros">
+                <button class="btn-filtro activo" data-categoria="todos">Todos</button>
+                <button class="btn-filtro" data-categoria="crustaceos">Crustáceos</button>
+                <button class="btn-filtro" data-categoria="moluscos">Moluscos</button>
+                <button class="btn-filtro" data-categoria="pescados">Pescados</button>
+            </div>
+            <div class="carrito-resumen">
+                <span>Pedido: <strong id="contador-carrito">0</strong> productos</span>
+                <button id="btn-ver-pedido" class="btn-secundario">Ver Resumen</button>
+            </div>
+        </div>
+
+        <div class="grid-productos" id="lista-productos">
+            <div class="producto-card" data-categoria="crustaceos">
+                <img src="img\Shrimp.webp" alt="Camarón Tigre Gigante" class="img-producto">
+                <h3>Camarón Tigre Gigante</h3>
+                <p>Bolsa de 1 kg, limpio y desvenado.</p>
+                <span class="precio">120 Bs / kg</span>
+                <button class="btn agregar-carrito" data-nombre="Camarón Tigre Gigante" data-precio="120">Agregar al pedido</button>
+            </div>
+
+            <div class="producto-card" data-categoria="moluscos">
+                <img src="img\images.jpeg" alt="Pulpo Entero" class="img-producto">
+                <h3>Pulpo Entero</h3>
+                <p>Ideal para parrilla o ceviche, 1.5 - 2 kg.</p>
+                <span class="precio">145 Bs / kg</span>
+                <button class="btn agregar-carrito" data-nombre="Pulpo Entero" data-precio="145">Agregar al pedido</button>
+            </div>
+
+            <div class="producto-card" data-categoria="crustaceos">
+                <img src="img\48096_3044.jpg" alt="langostinos 36-40" class="img-producto">
+                <h3>Langostinos 36-40</h3>
+                <p>Bolsa de 1 kg, limpio y desvenado.</p>
+                <span class="precio">135 Bs / kg</span>
+                <button class="btn agregar-carrito" data-nombre="Langostinos 36-40" data-precio="120">Agregar al pedido</button>
+            </div>
+
+            <div class="producto-card" data-categoria="moluscos">
+                <img src="img\Frozen-Squid-Ring-Anillas-De-Pota-Illex-Squid-Rings-Todarodes-Squid-Rings-Gigas-Squid-Rings-Frozen-Seafood.avif" alt="Anillas de Calamar" class="img-producto">
+                <h3>Anillas de Calamar</h3>
+                <p>Listas para rebozar, paquete de 1 kg.</p>
+                <span class="precio">85 Bs / kg</span>
+                <button class="btn agregar-carrito" data-nombre="Anillas de Calamar" data-precio="85">Agregar al pedido</button>
+            </div>
+
+            <div class="producto-card" data-categoria="crustaceos">
+                <img src="img\langostino-seleccionado.webp" alt="Langostinos U-15" class="img-producto">
+                <h3>Langostinos U-15</h3>
+                <p>Bolsa de 1 kg, limpio y desvenado.</p>
+                <span class="precio">170 Bs / caja</span>
+                <button class="btn agregar-carrito" data-nombre="Langostinos U-15" data-precio="160">Agregar al pedido</button>
+            </div>
+
+            <div class="producto-card" data-categoria="pescados">
+                <img src="img/FILETE-DE-SALMON-PORCIONADO-45A-scaled.webp" alt="Filete de Salmón" class="img-producto">
+                <h3>Filete de Salmón</h3>
+                <p>Corte fresco, envasado al vacío.</p>
+                <span class="precio">150 Bs / kg</span>
+                <button class="btn agregar-carrito" data-nombre="Filete de Salmón" data-precio="150">Agregar al pedido</button>
+            </div>
+
+            <div class="producto-card" data-categoria="crustaceos">
+                <img src="img\langostino-21-25.jpg" alt="langostinos 21-25" class="img-producto">
+                <h3>Langostinos 21-25</h3>
+                <p>Bolsa de 1 kg, limpio y desvenado.</p>
+                <span class="precio">150 Bs / kg</span>
+                <button class="btn agregar-carrito" data-nombre="Langostinos 21-25" data-precio="120">Agregar al pedido</button>
+            </div>
+
+            <div class="producto-card" data-categoria="pescados">
+                <img src="img/filete-trucha-congelado.png" alt="Filete de Trucha" class="img-producto">
+                <h3>Filete de Trucha</h3>
+                <p>Corte fresco sin espinas, envasado al vacío.</p>
+                <span class="precio">190 Bs / kg</span>
+                <button class="btn agregar-carrito" data-nombre="Filete de Trucha" data-precio="150">Agregar al pedido</button>
+            </div>
+
+            <div class="producto-card" data-categoria="crustaceos">
+                <img src="img\image-proxy.webp" alt="Mixtura de mariscos Crudo" class="img-producto">
+                <h3>Mixtura de mariscos Crudo</h3>
+                <p>Bolsa de 1 kg.</p>
+                <span class="precio">90 Bs / kg</span>
+                <button class="btn agregar-carrito" data-nombre="Mixtura de mariscos Crudo" data-precio="120">Agregar al pedido</button>
+            </div>
+
+            <div class="producto-card" data-categoria="pescados">
+                <img src="img/basa_filete.png" alt="Filete de Basa" class="img-producto">
+                <h3>Filete de Basa</h3>
+                <p>Corte fresco, envasado al vacío.</p>
+                <span class="precio">180 Bs / kg</span>
+                <button class="btn agregar-carrito" data-nombre="Filete de Basa" data-precio="150">Agregar al pedido</button>
+            </div>
+
+            <div class="producto-card" data-categoria="crustaceos">
+                <img src="img\ScreenShot2021-04-09at3.09.08pm_1200x.avif" alt="Ostiones" class="img-producto">
+                <h3>Ostiones</h3>
+                <p>Bolsa de 1 kg.</p>
+                <span class="precio">70 Bs / kg</span>
+                <button class="btn agregar-carrito" data-nombre="Ostiones" data-precio="120">Agregar al pedido</button>
+            </div>
+
+            <div class="producto-card" data-categoria="pescados">
+                <img src="img/filete-tilapia.png" alt="Filete de Tilapia" class="img-producto">
+                <h3>Filete de Tilapia</h3>
+                <p>Corte fresco, envasado al vacío.</p>
+                <span class="precio">185 Bs / kg</span>
+                <button class="btn agregar-carrito" data-nombre="Filete de Tilapia" data-precio="150">Agregar al pedido</button>
+            </div>
+
+            <div class="producto-card" data-categoria="pescados">
+                <img src="img/Dise_o_sin_t_tulo__16_-removebg-preview.png" alt="Filete de Atún" class="img-producto">
+                <h3>Filete de Atún</h3>
+                <p>Corte fresco, envasado al vacío.</p>
+                <span class="precio">250 Bs / kg</span>
+                <button class="btn agregar-carrito" data-nombre="Filete de Atún" data-precio="150">Agregar al pedido</button>
+            </div>
+
+            <div class="producto-card" data-categoria="moluscos">
+                <img src="img/images (1).jpeg" alt="Mejillones Media Concha" class="img-producto">
+                <h3>Mejillones Media Concha</h3>
+                <p>Precocidos y congelados, bolsa de 1 kg.</p>
+                <span class="precio">75 Bs / kg</span>
+                <button class="btn agregar-carrito" data-nombre="Mejillones Media Concha" data-precio="75">Agregar al pedido</button>
+            </div>
+        </div>
+
+        <!-- Panel desplegable del pedido -->
+        <div id="panel-pedido" class="panel-oculto">
+            <h2>Resumen de Cotización</h2>
+            <ul id="lista-pedido"></ul>
+            <p class="total-texto">Total Estimado: <strong id="total-pedido">0</strong> Bs</p>
+            <button id="btn-vaciar" class="btn-peligro">Vaciar</button>
+            <a href="contacto.html" class="btn">Solicitar Pedido</a>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 D' MAR S.R.L. Todos los derechos reservados.</p>
+    </footer>
+    <script src="js/java.js"></script>
+</body>
+</html>

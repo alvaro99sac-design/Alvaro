@@ -1,0 +1,384 @@
+/*----- 1. RESET BÁSICO Y ESTRUCTURA DEL BODY ------*/
+
+
+/* Elimina márgenes/rellenos por defecto y calcula anchos incluyendo bordes y padding */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Configura fondo general, color de texto y estructura vertical para mantener el footer abajo */
+body {
+    background-color: #f4f7f9;
+    color: #1e293b;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+
+/* ----- 2. ENCABEZADO Y NAVEGACIÓN ----*/
+
+/* Barra superior azul marino con borde inferior rojo*/
+header {
+    background-color: #0b2545;
+    color: #ffffff;
+    padding: 1rem 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 4px solid #e63946;
+}
+
+/* Estilo del nombre/marca de la empresa */
+.logo {
+    color: #e63946;
+    font-size: 1.6rem;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+/* Lista horizontal de enlaces de navegación en escritorio */
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+/* Enlaces del menú */
+nav a {
+    color: #ffffff;
+    text-decoration: none;
+    padding: 8px 14px;
+    font-weight: 500;
+    transition: background 0.3s;
+}
+
+/* Resalta el enlace al pasar el cursor o cuando corresponde a la página activa */
+nav a:hover,
+nav a.activo {
+    background-color: #1d4e89;
+    border-bottom: 2px solid #e63946;
+}
+
+
+/*------ 3. CONTENEDORES PRINCIPALES Y TÍTULOS -----*/
+
+/* Hace que el contenido central ocupe el espacio disponible entre header y footer */
+main {
+    flex: 1;
+}
+
+/* Contenedor centrado con ancho máximo para páginas internas */
+.contenedor {
+    max-width: 1100px;
+    margin: 2rem auto;
+    padding: 0 20px;
+}
+
+/* Título principal de cada sección con franja vertical roja a la izquierda */
+h1 {
+    color: #0b2545;
+    margin-bottom: 1.5rem;
+    border-left: 5px solid #e63946;
+    padding-left: 12px;
+}
+
+
+/*----- 4. PORTADA (HERO) Y DESTACADOS (INICIO) ------*/
+
+/* Banner principal en index.html */
+.hero {
+    background: linear-gradient(rgba(104, 47, 47, 0.85), rgba(55, 66, 100, 0.85)), #1d4e89;
+    color: #ffffff;
+    text-align: center;
+    padding: 5rem 20px;
+}
+
+/* Ajusta el h1 dentro del banner hero para que destaque en blanco sin borde lateral */
+.hero h1 {
+    color: #ffffff;
+    border: none;
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+}
+
+/* Párrafo descriptivo dentro del banner hero */
+.hero p {
+    font-size: 1.1rem;
+    margin-bottom: 2rem;
+}
+
+/* Bloque de beneficios o características destacadas */
+.destacados {
+    max-width: 1100px;
+    margin: 3rem auto;
+    padding: 0 20px;
+}
+
+/* Título centrado de la sección de destacados */
+.destacados h2 {
+    text-align: center;
+    margin-bottom: 2rem;
+    color: #0b2545;
+}
+
+
+/*----- 5. GRILLAS Y TARJETAS CUADRADAS ------*/
+
+/* Cuadrícula adaptable para tarjetas de beneficios y productos */
+.grid-cards,
+.grid-productos {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+}
+
+/* Estilo base cuadrado para tarjetas y bloques informativos */
+.card,
+.producto-card,
+.nosotros-bloque,
+.info-contacto,
+.formulario {
+    background: #ffffff;
+    border: 1px solid #0b2545;
+    padding: 20px;
+}
+
+/* Títulos dentro de las tarjetas */
+.card h3,
+.producto-card h3 {
+    color: #0b2545;
+    margin-bottom: 10px;
+}
+
+/* Imagen dentro de cada tarjeta de producto */
+.img-producto {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    display: block;
+    margin-bottom: 15px;
+}
+
+/* Precio destacado de cada producto */
+.precio {
+    display: block;
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: #e63946;
+    margin: 12px 0;
+}
+
+
+/*------ 6. BOTONES ------*/
+
+/* Propiedades compartidas por todos los botones */
+.btn,
+.btn-secundario,
+.btn-peligro,
+.btn-filtro {
+    display: inline-block;
+    padding: 10px 18px;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+    text-decoration: none;
+    text-align: center;
+}
+
+/* Botón principal rojo */
+.btn {
+    background-color: #0b2545;
+    color: #ffffff;
+}
+
+/* Cambio de color al pasar el cursor sobre el botón principal */
+.btn:hover {
+    background-color: #e63946;
+}
+
+/* Botón secundario azul marino */
+.btn-secundario {
+    background-color: #0b2545;
+    color: #ffffff;
+}
+
+/* Botón neutro/gris para vaciar pedido */
+.btn-peligro {
+    background-color: #64748b;
+    color: #ffffff;
+}
+
+
+/*----- 7. FILTROS Y PANEL DE COTIZACIÓN (PRODUCTOS) -----*/
+
+/* Barra superior con botones de categoría y contador del pedido */
+.barra-herramientas {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-bottom: 20px;
+    background: #ffffff;
+    padding: 15px;
+    border: 1px solid #0b2545;
+}
+
+/* Botones de filtro por categoría */
+.btn-filtro {
+    background-color: #e2e8f0;
+    color: #1e293b;
+}
+
+/* Categoría actualmente seleccionada por JavaScript */
+.btn-filtro.activo {
+    background-color: #0b2545;
+    color: #e63946;
+}
+
+/* Panel de cotización oculto por defecto */
+.panel-oculto {
+    display: none;
+    background: #ffffff;
+    border: 2px solid #0b2545;
+    color: #0b2545;
+    padding: 20px;
+    margin-top: 25px;
+}
+
+/* Muestra el panel cuando JavaScript agrega la clase "mostrar" */
+.panel-oculto.mostrar {
+    display: block;
+}
+
+/* Lista de productos agregados al pedido */
+#lista-pedido {
+    margin: 15px 0;
+    padding-left: 20px;
+}
+
+/* Texto del total estimado */
+.total-texto {
+    font-size: 1.2rem;
+    margin-bottom: 15px;
+}
+
+
+/*----- 8. NOSOTROS, CONTACTOS Y PIE DE PÁGINA -----*/
+
+/* Separación inferior para el bloque de historia en nosotros.html */
+.nosotros-bloque {
+    margin-bottom: 20px;
+}
+
+/* Dos columnas en contactos.html: datos directos y formulario */
+.contacto-grid {
+    display: grid;
+    grid-template-columns: 1fr 1.5fr;
+    gap: 20px;
+}
+
+/* Separación entre líneas de información de contacto */
+.info-contacto p {
+    margin-bottom: 12px;
+}
+
+/* Etiquetas del formulario */
+.formulario label {
+    display: block;
+    margin-top: 12px;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+/* Campos de texto y área de mensaje */
+.formulario input,
+.formulario textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #94a3b8;
+    margin-bottom: 10px;
+}
+
+/* Mensaje de confirmación al enviar el formulario */
+.mensaje-exito {
+    margin-top: 15px;
+    color: #0b2545;
+    font-weight: bold;
+}
+
+/* Pie de página institucional */
+footer {
+    background-color: #0b2545;
+    color: #ffffff;
+    text-align: center;
+    padding: 1.2rem;
+    margin-top: 3rem;
+}
+
+
+/*----- 9. MENÚ HAMBURGUESA Y DISEÑO RESPONSIVE -----*/
+
+/* Botón hamburguesa oculto en pantallas grandes */
+.menu-toggle {
+    display: none;
+    background: none;
+    border: 1px solid #ffffff;
+    color: #ffffff;
+    font-size: 1.6rem;
+    padding: 4px 10px;
+    cursor: pointer;
+}
+
+/* Reglas aplicadas en pantallas de hasta 768px (celulares y tablets) */
+@media (max-width: 768px) {
+    /* Permite que el menú desplegable baje ocupando todo el ancho del header */
+    header {
+        flex-wrap: wrap;
+    }
+
+    /* Muestra el botón hamburguesa en móviles */
+    .menu-toggle {
+        display: block;
+    }
+
+    /* Oculta el menú por defecto en móviles hasta que tenga la clase "abierto" */
+    nav {
+        display: none;
+        width: 100%;
+        margin-top: 12px;
+        border-top: 1px solid #1d4e89;
+        padding-top: 10px;
+    }
+
+    /* Muestra el menú cuando JavaScript activa la clase "abierto" */
+    nav.abierto {
+        display: block;
+    }
+
+    /* Cambia los enlaces de fila a columna vertical */
+    nav ul {
+        flex-direction: column;
+        gap: 0;
+    }
+
+    /* Separador horizontal entre opciones del menú móvil */
+    nav li {
+        border-bottom: 1px solid #1d4e89;
+    }
+
+    /* Amplía el área táctil de cada enlace */
+    nav a {
+        display: block;
+        padding: 12px;
+    }
+
+    /* Apila información y formulario en una sola columna en pantallas pequeñas */
+    .contacto-grid {
+        grid-template-columns: 1fr;
+    }
+}
